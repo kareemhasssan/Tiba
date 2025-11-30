@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIBA Egypt - كاميرات المراقبة وأنظمة الأمان المتكاملة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="image/logo.png">
+
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="image/logo.png" alt="TIBA Egypt Logo">
+                <h1>TIBA Egypt</h1>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="nav">
+                <a href="#home">الصفحة الرئيسية</a>
+                <a href="#products">المنتجات</a>
+                <a href="#services">الخدمات</a>
+                <a href="#gallery">الصور والفيديوهات</a>
+                <a href="#contact">اتصل بنا</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>مرحباً بك في TIBA Egypt</h2>
+            <p>رائدة في مجال كاميرات المراقبة وأنظمة الأمان المتكاملة. نحن نقدم لك الحلول الأكثر تطورًا وأمانًا لحماية منزلك، شركتك، أو مكان عملك، باستخدام أفضل العلامات التجارية مثل Dahua، Uniview، HiLook، Tiandy وغيرها.</p>
+            <div class="hero-subtitle">
+                كاميرات المراقبة • أنظمة الأمان المتكاملة • حلول تكنولوجيا المعلومات
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Carousel Section -->
+    <section class="carousel-section" id="gallery">
+        <h2 class="section-title">معرض الصور</h2>
+        <div class="carousel-container">
+            <div class="carousel-wrapper">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-item">
+                        <img src="image/sora1.jpg" alt="كاميرات مراقبة داخلية">
+                        <div class="carousel-caption">
+                            <h3>كاميرات مراقبة داخلية</h3>
+                            <p>أحدث تقنيات المراقبة الداخلية بجودة عالية</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/sora2.jpg" alt="كاميرات مراقبة خارجية">
+                        <div class="carousel-caption">
+                            <h3>كاميرات مراقبة خارجية</h3>
+                            <p>حماية شاملة للمحيط الخارجي</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/sora3.jpg" alt="أنظمة الإنتركم">
+                        <div class="carousel-caption">
+                            <h3>أنظمة الإنتركم</h3>
+                            <p>أنظمة اتصال داخلي متطورة</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/sora4.jpg" alt="أنظمة التحكم في الوصول">
+                        <div class="carousel-caption">
+                            <h3>أنظمة التحكم في الوصول</h3>
+                            <p>تحكم ذكي في الدخول والخروج</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/sora5.jpg" alt="أنظمة البصمة">
+                        <div class="carousel-caption">
+                            <h3>أنظمة البصمة</h3>
+                            <p>تقنية التعرف على البصمة الحديثة</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/sora6.jpg" alt="أنظمة الفاير">
+                        <div class="carousel-caption">
+                            <h3>أنظمة الفاير</h3>
+                            <p>أنظمة إنذار الحريق المتقدمة</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/sora7.jpg" alt="أنظمة الكاشير">
+                        <div class="carousel-caption">
+                            <h3>أنظمة الكاشير</h3>
+                            <p>حلول نقاط البيع الحديثة</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/sora8.jpg" alt="أنظمة الساوند سيستم">
+                        <div class="carousel-caption">
+                            <h3>أنظمة الساوند سيستم</h3>
+                            <p>أنظمة صوتية احترافية</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="image/sora9.jpg" alt="السنترالات">
+                        <div class="carousel-caption">
+                            <h3>السنترالات</h3>
+                            <p>أنظمة اتصالات متطورة</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="" alt="حلول متكاملة">
+                        <div class="carousel-caption">
+                            <h3>حلول متكاملة</h3>
+                            <p>أنظمة أمان شاملة ومتكاملة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn" onclick="moveCarousel(-1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <button class="carousel-btn" onclick="moveCarousel(1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+            <div class="carousel-indicators" id="indicators"></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <h2 class="section-title">منتجاتنا وخدماتنا</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3>كاميرات المراقبة</h3>
+                <p>نوفر أحدث كاميرات المراقبة من Dahua، Uniview، HiLook، Tiandy بجودة عالية ورؤية ليلية متطورة</p>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">
+                    <i class="fas fa-phone-volume"></i>
+                </div>
+                <h3>السنترالات</h3>
+                <p>أنظمة اتصالات حديثة للشركات والمؤسسات بأحدث التقنيات</p>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">
+                    <i class="fas fa-door-open"></i>
+                </div>
+                <h3>أنظمة الإنتركم</h3>
+                <p>أنظمة اتصال داخلي ذكية للمنازل والمباني السكنية والتجارية</p>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">
+                    <i class="fas fa-fingerprint"></i>
+                </div>
+                <h3>أنظمة البصمة</h3>
+                <p>أنظمة حضور وانصراف بتقنية البصمة والتعرف على الوجه</p>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">
+                    <i class="fas fa-fire-extinguisher"></i>
+                </div>
+                <h3>أنظمة الفاير</h3>
+                <p>أنظمة إنذار وإطفاء الحريق المتطورة لحماية ممتلكاتك</p>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">
+                    <i class="fas fa-cash-register"></i>
+                </div>
+                <h3>أنظمة الكاشير</h3>
+                <p>حلول نقاط البيع الذكية لإدارة المحلات والمطاعم</p>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">
+                    <i class="fas fa-volume-up"></i>
+                </div>
+                <h3>أنظمة الساوند سيستم</h3>
+                <p>أنظمة صوتية احترافية للمساجد والقاعات والشركات</p>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>أنظمة التحكم في الوصول</h3>
+                <p>تحكم ذكي في الدخول والخروج بأحدث التقنيات الأمنية</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands-section" id="services">
+        <h2 class="section-title">موزع معتمد لأفضل العلامات التجارية</h2>
+        <div class="brands-grid">
+            <div class="brand-item">
+                <h4>Dahua</h4>
+            </div>
+            <div class="brand-item">
+                <h4>Uniview</h4>
+            </div>
+            <div class="brand-item">
+                <h4>HiLook</h4>
+            </div>
+            <div class="brand-item">
+                <h4>Tiandy</h4>
+            </div>
+            <div class="brand-item">
+                <h4>TP-Link</h4>
+            </div>
+            <div class="brand-item">
+                <h4>ZK</h4>
+            </div>
+            <div class="brand-item">
+                <h4>Tenda</h4>
+            </div>
+            <div class="brand-item">
+                <h4>Skyworth</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>TIBA Egypt</h3>
+                <p>رائدة في مجال كاميرات المراقبة وأنظمة الأمان المتكاملة في مصر</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <div class="contact-info">
+                    <i class="fas fa-phone"></i>
+                    <p>01110552855</p>
+                </div>
+                <div class="contact-info">
+                    <i class="fas fa-phone"></i>
+                    <p>01146172767</p>
+                </div>
+                <div class="contact-info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>وسط البلد – القاهرة</p>
+                </div>
+                <div class="contact-info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>المنيا – مصر</p>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <a href="#home">الصفحة الرئيسية</a>
+                <a href="#products">المنتجات</a>
+                <a href="#services">خدماتنا</a>
+                <a href="#gallery">الصور والفيديوهات</a>
+                <a href="#contact">اتصل بنا</a>
+            </div>
+            <div class="footer-section">
+                <h3>معلومات إضافية</h3>
+                <a href="#">الأسئلة الشائعة</a>
+                <a href="#">سياسة الخصوصية</a>
+                <a href="#">الشروط والأحكام</a>
+                <a href="#">الدعم الفني</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TIBA Egypt. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+</html>
